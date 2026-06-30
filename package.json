@@ -26,6 +26,6 @@
   },
   "devDependencies": {
     "snazzy": "^7.0.0",
-    "standard": "^10.0.3"
+    "standard": "^17.1.2"
   }
 }
